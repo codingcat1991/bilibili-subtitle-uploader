@@ -27,7 +27,8 @@ class BccParser(object):
         num = 1
         content = ""
         with open(os.path.join('./inf', srtf), 'r', encoding=code) as f:
-            counttt = len(open(os.path.join('./inf', srtf), 'r', encoding=code).readlines()) - 1
+            counttt = len(f.readlines())
+        with open(os.path.join('./inf', srtf), 'r', encoding=code) as f:
             for index, value in enumerate(f.readlines()):
                 value = value.strip('\n')
                 if value == str(num):
